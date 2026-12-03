@@ -1,28 +1,17 @@
-import java.util.*;
-public class Solution {
-    public int singleNonDuplicate(int[] arr) {
-        int n = arr.length;
-
-        if (n == 1) return arr[0];
-
-        for (int i = 0; i < n; i++) {
-
-            if (i == 0) {
-                if (arr[i] != arr[i + 1])
-                    return arr[i];
-            }
-
-            else if (i == n - 1) {
-                if (arr[i] != arr[i - 1])
-                    return arr[i];
-            }
-
-            else {
-                if (arr[i] != arr[i - 1] && arr[i] != arr[i + 1])
-                    return arr[i];
+class Solution {
+    public int singleNonDuplicate(int[] nums) {
+        HashMap<Integer,Integer> freq=new HashMap<>();
+        for(int i=0;i<nums.length;i++){
+            freq.put(nums[i],freq.getOrDefault(nums[i],0)+1);
+        }
+        
+        for (Map.Entry<Integer, Integer> entry : freq.entrySet()) {
+            int key = entry.getKey();
+            int value = entry.getValue();
+            if(value==1){
+                return key;
             }
         }
-
         return -1;
     }
 }
