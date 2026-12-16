@@ -15,6 +15,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/roh-eng/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/roh-eng/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0048-rotate-image](https://github.com/roh-eng/Leetcode/tree/master/0048-rotate-image) |
+| [0053-maximum-subarray](https://github.com/roh-eng/Leetcode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/roh-eng/Leetcode/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/roh-eng/Leetcode/tree/master/0056-merge-intervals) |
 | [0064-minimum-path-sum](https://github.com/roh-eng/Leetcode/tree/master/0064-minimum-path-sum) |
@@ -1101,6 +1102,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/roh-eng/Leetcode/tree/master/0053-maximum-subarray) |
 | [0064-minimum-path-sum](https://github.com/roh-eng/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0118-pascals-triangle](https://github.com/roh-eng/Leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/roh-eng/Leetcode/tree/master/0119-pascals-triangle-ii) |
@@ -1172,6 +1174,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/roh-eng/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0053-maximum-subarray](https://github.com/roh-eng/Leetcode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/roh-eng/Leetcode/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/roh-eng/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/roh-eng/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
